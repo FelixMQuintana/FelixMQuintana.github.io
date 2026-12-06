@@ -3,17 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Felix M. Quintana | Academic Portfolio| AI GENERATED, UNDER CONSTRUCTION</title>
+    <title>Felix M. Quintana | PhD Student, Rice University</title>
+    <meta name="description" content="Felix M. Quintana is a Computer Science PhD student at Rice University building computational methods for biosecurity: pathogen detection, engineered DNA detection, and protein function prediction.">
+    <meta name="author" content="Felix M. Quintana">
+    <meta property="og:title" content="Felix M. Quintana | PhD Student, Rice University">
+    <meta property="og:description" content="Computational methods for biosecurity: pathogen detection, engineered DNA detection, and protein function prediction.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://felixmquintana.github.io/">
+    <meta property="og:image" content="https://felixmquintana.github.io/assets/profile.jpg">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%232c3e50'/><text x='50' y='66' font-size='48' font-family='Arial,sans-serif' font-weight='700' text-anchor='middle' fill='white'>FQ</text></svg>">
     <link rel="stylesheet" href="style.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
 </head>
 <body>
 
     <nav>
         <div class="nav-content">
-            <h1 class="logo">Felix M. Quintana</h1>
+            <a href="#about" class="logo">Felix M. Quintana</a>
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
+                <li><a href="#research">Research</a></li>
                 <li><a href="#news">News</a></li>
                 <li><a href="#publications">Publications</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -21,72 +30,126 @@
         </div>
     </nav>
 
-    <header id="about" class="container">
-        <div class="profile-container">
-            <img src="https://via.placeholder.com/200" alt="Felix M. Quintana" class="profile-pic">
-            <div class="bio">
-                <h2>Felix M. Quintana</h2>
-                <p class="title">PhD Student</p>
-                <p class="affiliation">Rice University</p>
-                <p class="description">
-                    I am a PhD Student at Rice University, working at the intersection of computer science and biology. 
-                    I am co-advised by <a href="https://www.kavrakilab.org/" target="_blank">Dr. Lydia Kavraki</a> and 
-                    <a href="https://www.treangenlab.com/" target="_blank">Dr. Todd Treangen</a>. My work focuses on 
-                    developing computational methods for detecting malicious DNA, including pathogen detection and engineered DNA detection.
-                </p>
-                <div class="social-links">
-                    <a href="https://scholar.google.com/citations?user=RP-rcmIAAAAJ&hl=en" target="_blank" title="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
-                    <a href="https://github.com/" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://twitter.com/" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
-                    <a href="mailto:your.email@rice.edu" title="Email"><i class="fas fa-envelope"></i></a>
+    <main>
+        <header id="about" class="container">
+            <div class="profile-container">
+                <img src="assets/profile.jpg" alt="Portrait of Felix M. Quintana" class="profile-pic" width="200" height="200">
+                <div class="bio">
+                    <h1>Felix M. Quintana</h1>
+                    <p class="title">PhD Student, Computer Science</p>
+                    <p class="affiliation">Rice University &middot; Houston, TX</p>
+                    <p class="description">
+                        I work at the intersection of computer science and biology, co-advised by
+                        <a href="https://www.kavrakilab.org/" target="_blank" rel="noopener">Dr. Lydia Kavraki</a> and
+                        <a href="https://treangenlab.com/" target="_blank" rel="noopener">Dr. Todd Treangen</a>.
+                        My research develops computational methods for detecting malicious DNA, including pathogen
+                        screening, engineered plasmid detection, and protein function prediction in the age of
+                        generative models.
+                    </p>
+                    <p class="description">
+                        Before Rice, I earned my B.S. in Computer Science at Lehigh University, where I combined molecular
+                        dynamics and pattern recognition to predict protein&ndash;protein and protein&ndash;ligand binding.
+                        I then worked as a software validation engineer at Intel, validating security technologies for
+                        enterprise products. Outside the lab I enjoy running and watching movies with my cats.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://scholar.google.com/citations?user=RP-rcmIAAAAJ&hl=en" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+                        <a href="https://github.com/FelixMQuintana" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://treangenlab.com/profiles/fquinanta/" target="_blank" rel="noopener" title="Treangen Lab profile" aria-label="Treangen Lab profile"><i class="fas fa-flask"></i></a>
+                    </div>
                 </div>
             </div>
-        </div>
-    </header>
+        </header>
 
-    <section id="news" class="container">
-        <h3><i class="fas fa-newspaper"></i> Recent News</h3>
-        <ul class="news-list">
-            <li><strong>[Apr 2026]</strong> Updating my academic portfolio!</li>
-            <li><strong>[Month Year]</strong> Add a note about a recent paper publication, presentation, or award here.</li>
-            <li><strong>[Month Year]</strong> Joined the Kavraki and Treangen labs at Rice University.</li>
-        </ul>
-    </section>
+        <section id="research" class="container">
+            <h2><i class="fas fa-dna"></i> Research Interests</h2>
+            <div class="research-grid">
+                <div class="research-card">
+                    <h3>Engineered DNA Detection</h3>
+                    <p>Tools that tell natural from genetically engineered sequences, such as plasmids carrying codon-optimized or chimeric constructs, to strengthen synthetic DNA screening.</p>
+                </div>
+                <div class="research-card">
+                    <h3>Pathogen Screening</h3>
+                    <p>Predicting microbial virulence from protein sequence and structure, so that novel and unannotated proteins can be assessed without relying on existing annotations.</p>
+                </div>
+                <div class="research-card">
+                    <h3>Protein Function &amp; Clustering</h3>
+                    <p>Large-scale protein clustering, function prediction, and careful assessment of models, including proteins produced by generative methods.</p>
+                </div>
+            </div>
+        </section>
 
-    <section id="publications" class="container">
-        <h3><i class="fas fa-book"></i> Selected Publications</h3>
-        
-        <div class="publication">
-            <div class="pub-details">
-                <h4 class="pub-title">[Paste Your Most Recent/Top Paper Title Here]</h4>
-                <p class="pub-authors"><strong>Felix M. Quintana</strong>, [Co-author 1], [Co-author 2], Todd Treangen, Lydia Kavraki</p>
-                <p class="pub-venue">[Journal/Conference Name], 202X</p>
+        <section id="news" class="container">
+            <h2><i class="fas fa-newspaper"></i> Recent News</h2>
+            <ul class="news-list">
+                <li><time datetime="2026-09">Sep 2026</time> <span>Co-authored paper on <a href="https://doi.org/10.1038/s41467-026-77459-3" target="_blank" rel="noopener">defending synthetic DNA orders against splitting-based obfuscation</a> published in <em>Nature Communications</em>.</span></li>
+                <li><time datetime="2026-06">Jun 2026</time> <span>Our Treangen Lab team placed <strong>second</strong> in Round 1 of the DARPA Bio-Attribution Challenge, screening 250 terabytes of environmental sequencing data within eight hours.</span></li>
+                <li><time datetime="2026-05">May 2026</time> <span>Presented <a href="https://doi.org/10.1109/spw72489.2026.00019" target="_blank" rel="noopener">&ldquo;Towards Enhanced Detection of Genetically Engineered Plasmids&rdquo;</a> at the IEEE Symposium on Security and Privacy Workshops (SPW).</span></li>
+                <li><time datetime="2025">2025</time> <span>Co-authored an <a href="https://doi.org/10.1177/15356760251401228" target="_blank" rel="noopener">inter-tool analysis of a NIST benchmark for nucleic acid sequence screening</a> in <em>Applied Biosafety</em>.</span></li>
+                <li><time datetime="2023-09">Sep 2023</time> <span>Presented work on predicting microbial virulence with protein language models and structure at ACM-BCB 2023 in Houston.</span></li>
+            </ul>
+        </section>
+
+        <section id="publications" class="container">
+            <h2><i class="fas fa-book"></i> Publications</h2>
+
+            <article class="publication">
+                <span class="pub-tag">Biosecurity</span>
+                <h3 class="pub-title">Defending synthetic DNA orders against intra-order splitting-based obfuscation</h3>
+                <p class="pub-authors">Shaked Tayouri-Attia, Vladislav Kogan, Jacob Beal, &hellip;, Ryan Doughty, <strong>Felix Quintana</strong>, Joshua Stallings, Michael Nute, Todd J. Treangen, &hellip;, Rami Puzis</p>
+                <p class="pub-venue"><em>Nature Communications</em>, 2026</p>
                 <div class="pub-links">
-                    <a href="#">[PDF]</a>
-                    <a href="#">[Code]</a>
-                    <a href="#">[DOI]</a>
+                    <a href="https://doi.org/10.1038/s41467-026-77459-3" target="_blank" rel="noopener"><i class="fas fa-link"></i> DOI</a>
                 </div>
-            </div>
-        </div>
+            </article>
 
-        <div class="publication">
-            <div class="pub-details">
-                <h4 class="pub-title">[Paste Your Second Paper Title Here]</h4>
-                <p class="pub-authors">[Lead Author], <strong>Felix M. Quintana</strong>, [Other Authors]</p>
-                <p class="pub-venue">[Journal/Conference Name], 202X</p>
+            <article class="publication">
+                <span class="pub-tag">Biosecurity</span>
+                <h3 class="pub-title">Towards Enhanced Detection of Genetically Engineered Plasmids</h3>
+                <p class="pub-authors"><strong>Felix M. Quintana</strong>, Ryan D. Doughty, Michael G. Nute, Lydia E. Kavraki, Todd J. Treangen</p>
+                <p class="pub-venue">IEEE Symposium on Security and Privacy Workshops (SPW), 2026, pp. 171&ndash;176</p>
                 <div class="pub-links">
-                    <a href="#">[PDF]</a>
-                    <a href="#">[GitHub]</a>
+                    <a href="https://doi.org/10.1109/spw72489.2026.00019" target="_blank" rel="noopener"><i class="fas fa-link"></i> DOI</a>
                 </div>
-            </div>
-        </div>
-        
-        <p><a href="https://scholar.google.com/citations?user=RP-rcmIAAAAJ&hl=en" class="scholar-link" target="_blank">View all publications on Google Scholar &rarr;</a></p>
-    </section>
+            </article>
+
+            <article class="publication">
+                <span class="pub-tag">Biosecurity</span>
+                <h3 class="pub-title">Inter-tool analysis of a NIST dataset for assessing baseline nucleic acid sequence screening</h3>
+                <p class="pub-authors">Tyler S. Laird, Kevin Flyangolts, Craig Bartling, &hellip;, Ryan Doughty, <strong>Felix Quintana</strong>, Michael Nute, Todd J. Treangen, &hellip;, Samuel P. Forry</p>
+                <p class="pub-venue"><em>Applied Biosafety</em>, 2025</p>
+                <div class="pub-links">
+                    <a href="https://doi.org/10.1177/15356760251401228" target="_blank" rel="noopener"><i class="fas fa-link"></i> DOI</a>
+                </div>
+            </article>
+
+            <article class="publication">
+                <span class="pub-tag">Pathogen Screening</span>
+                <h3 class="pub-title">Leveraging Large Language Models for Predicting Microbial Virulence from Protein Structure and Sequence</h3>
+                <p class="pub-authors"><strong>Felix Quintana</strong>, Todd J. Treangen, Lydia E. Kavraki</p>
+                <p class="pub-venue">ACM Conference on Bioinformatics, Computational Biology, and Health Informatics (ACM-BCB), 2023</p>
+                <div class="pub-links">
+                    <a href="https://www.kavrakilab.org/publications/quintana2023llm.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+                    <a href="https://github.com/FelixMQuintana/lm-gvp-funsocs" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+                    <a href="https://doi.org/10.1145/3584371.3612953" target="_blank" rel="noopener"><i class="fas fa-link"></i> DOI</a>
+                </div>
+            </article>
+
+            <p><a href="https://scholar.google.com/citations?user=RP-rcmIAAAAJ&hl=en" class="scholar-link" target="_blank" rel="noopener">View all publications on Google Scholar &rarr;</a></p>
+        </section>
+    </main>
 
     <footer id="contact">
-        <div class="container">
-            <p>&copy; 2026 Felix M. Quintana. Built for GitHub Pages.</p>
+        <div class="container footer-content">
+            <h2>Get in touch</h2>
+            <p>I&rsquo;m always happy to talk about biosecurity, DNA screening, and protein machine learning.</p>
+            <div class="footer-links">
+                <a href="https://github.com/FelixMQuintana" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://scholar.google.com/citations?user=RP-rcmIAAAAJ&hl=en" target="_blank" rel="noopener"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
+                <a href="https://treangenlab.com/" target="_blank" rel="noopener"><i class="fas fa-flask"></i> Treangen Lab</a>
+                <a href="https://www.kavrakilab.org/" target="_blank" rel="noopener"><i class="fas fa-robot"></i> Kavraki Lab</a>
+            </div>
+            <p class="copyright">&copy; 2026 Felix M. Quintana</p>
         </div>
     </footer>
 
